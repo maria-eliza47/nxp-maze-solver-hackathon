@@ -31,6 +31,7 @@ This repository contains the complete **MCUXpresso IDE firmware project**, **har
 - **Power:** 2S `7.4V` `2200mAh` LiPo battery with regulated `5.0V` logic rail (`MP1584EN`)
 - **Algorithm:** Deterministic `follow_segment → cross_junction → choose → turn` state pipeline with Left-Hand / Right-Hand exploration, online angle-based shortest-path minimization (`x B y`), and faster Run 2 replay
 - **Telemetry:** Built-in `.noinit` SRAM Black-Box flight recorder (`128` events, zero-latency) dumped via `CHECKPOINT 6`
+- **Demo Video:** [▶ Watch the Final Hackathon Run (video-hackaton-finala.mp4)](videos/video-hackaton-finala.mp4)
 
 ---
 
@@ -47,6 +48,8 @@ nxp-maze-solver-hackathon/
 │   ├── pcb-closseup.jpeg              # Assembled NXPCUP shield close-up
 │   ├── montaj1.jpeg                   # Fully assembled robot view
 │   └── montajdesus.jpeg               # Top-down view of the assembled robot
+├── videos/
+│   └── video-hackaton-finala.mp4      # Final hackathon run demo video
 └── nxpcup-linefollower/               # Importable MCUXpresso IDE project (FRDM-MCXN947)
     ├── source/
     │   ├── maze_solver.c              # Complete maze solver, PD controller, replay & black-box
