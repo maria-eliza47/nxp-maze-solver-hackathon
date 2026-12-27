@@ -1,0 +1,27 @@
+# MCUXpresso / Eclipse build outputs
+Debug/
+Release/
+*.o
+*.d
+*.su
+*.axf
+*.bin
+*.hex
+*.elf
+*.map
+*.lst
+*.srec
+
+# IDE workspace metadata & logs
+.metadata/
+.mcuxpressoide_packages_support/
+AzureRTOS_TAD_logs/
+FreeRTOS_TAD_logs/
+ZephyrRTOS_TAD_logs/
+*.bak
+*.tmp
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
